@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-13T01:12:53.507414+00:00",
+  "last_checked": "2026-12-14T00:59:13.988557+00:00",
   "benefits": [
     {
       "id": "health-care",
@@ -176,7 +176,7 @@
       "url": "https://www.va.gov/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:50.929935+00:00"
+      "checked_at": "2026-12-14T00:59:10.202367+00:00"
     },
     {
       "id": "health",
@@ -184,7 +184,7 @@
       "url": "https://www.va.gov/health-care/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:51.225822+00:00"
+      "checked_at": "2026-12-14T00:59:10.651141+00:00"
     },
     {
       "id": "disability",
@@ -192,7 +192,7 @@
       "url": "https://www.va.gov/disability/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:51.532662+00:00"
+      "checked_at": "2026-12-14T00:59:11.085609+00:00"
     },
     {
       "id": "education",
@@ -200,7 +200,7 @@
       "url": "https://www.va.gov/education/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:51.828357+00:00"
+      "checked_at": "2026-12-14T00:59:11.529579+00:00"
     },
     {
       "id": "home-loans",
@@ -208,7 +208,7 @@
       "url": "https://www.va.gov/housing-assistance/home-loans/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:52.121700+00:00"
+      "checked_at": "2026-12-14T00:59:11.953676+00:00"
     },
     {
       "id": "pension",
@@ -216,7 +216,7 @@
       "url": "https://www.va.gov/pension/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:52.418726+00:00"
+      "checked_at": "2026-12-14T00:59:12.416917+00:00"
     },
     {
       "id": "caregivers",
@@ -224,7 +224,7 @@
       "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:52.714390+00:00"
+      "checked_at": "2026-12-14T00:59:12.838148+00:00"
     },
     {
       "id": "burials",
@@ -232,7 +232,7 @@
       "url": "https://www.va.gov/burials-memorials/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:53.013815+00:00"
+      "checked_at": "2026-12-14T00:59:13.293898+00:00"
     },
     {
       "id": "survivors",
@@ -240,7 +240,7 @@
       "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:53.316380+00:00"
+      "checked_at": "2026-12-14T00:59:13.728623+00:00"
     },
     {
       "id": "crisis",
@@ -248,7 +248,7 @@
       "url": "https://www.veteranscrisisline.net/",
       "ok": true,
       "status": 200,
-      "checked_at": "2026-12-13T01:12:53.507272+00:00"
+      "checked_at": "2026-12-14T00:59:13.988415+00:00"
     }
   ]
 }
